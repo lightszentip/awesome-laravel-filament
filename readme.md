@@ -134,6 +134,7 @@ CMS Solutions in Laravel
 - [Layout - Panel Switch](https://github.com/bezhansalleh/filament-panel-switch)
 - [Layout - Alerts](https://github.com/CodeWithDennis/filament-simple-alert)
 - [Other - Exception Handling](https://github.com/bezhansalleh/filament-exceptions)
+- [CMS - FilamentCraft website builder (commercial)](https://filamentcraft.dev)
 
 ## Orchid
 
